@@ -8,3 +8,9 @@ Several different applications for getting instant feedback from students exists
 
 ### Socrative
 This tool requires teachers to sign up for an account. From the website (or the teachers' app), teachers develop a quiz or a poll, add a few questions, and get a code to provide the students. Students use the student Socrative app to access a particular quiz or poll from a number that is assigned. After they submit the answers, teachers can access the results. This tool provides all the features a sophisticated student response system for FREE, including the ability to track student progress and download the results on to their computer.
+
+### Mentimeter 
+It is a cloud-based tool that lets you engage and interact with your audience in real-time. You set the questions and your audience can give their input via a mobile phone or any other Internet connected device.
+The voting starts by creating an event. You can start from scratch and create your own questions, or use one of our best practice examples. The audience goes to the voting web-site, enters the code for your presentation and votes. No installation or setup needed. The result will be displayed in real-time as the votes drop in. It is possible to hide the results until everybody is finished.
+
+### GoSoapBox
