@@ -5,3 +5,6 @@ The idea came from our personal experiences in going through the education proce
 
 #Analysis of existing apps
 Several different applications for getting instant feedback from students exists already on the market.
+
+**Socrative **
+This tool requires teachers to sign up for an account. From the website (or the teachers' app), teachers develop a quiz or a poll, add a few questions, and get a code to provide the students. Students use the student Socrative app to access a particular quiz or poll from a number that is assigned. After they submit the answers, teachers can access the results. This tool provides all the features a sophisticated student response system for FREE, including the ability to track student progress and download the results on to their computer.
