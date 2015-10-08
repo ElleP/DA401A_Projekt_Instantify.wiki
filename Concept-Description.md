@@ -12,13 +12,6 @@ The targeted users of our concept is lecturers at Malmö University who wants to
 ##Context
 One individual at Malmö University (a lecturer) wants to get instant feedback from many individuals (students) about a specific question/topic during a lecture. 
 
-##Detailed description
 
-###Android app
-The android app will be used by the students. The android app will show the question/topic chosen by the lecturer and should have an input field that will accept a word. The users should only be able to answer the question/topic once. The android app should have a button to send the word.
-
-###Firebase
-
-###Public screen
 
 
