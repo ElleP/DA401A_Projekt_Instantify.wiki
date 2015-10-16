@@ -1,4 +1,4 @@
-#Niagara Instant Feedback
+#Instantify
 
 Final project in course DA401A - Application Development for Android at Malmö University  
 Group members: Nataliia Mykhailovska, Julian Blair, Patrik Beijar and Michelle Pantorp
