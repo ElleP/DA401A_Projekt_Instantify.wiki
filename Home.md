@@ -1,5 +1,5 @@
 #Welcome,  
-to the wiki for the Niagara Instant Feedback!
+to the wiki for Instantify!
 
 
 
