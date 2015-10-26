@@ -30,4 +30,20 @@ Scenarios teachers wanted to use Instantify in:
 
 The interviews also revealed that the teachers has a higher demand on functionality than what was first intended for the project. As a respons to these demands we took these demands into consideration och planned them into future releases of the Instantify system.
 
+## Planned releases
+
+First stable version (1.0).
+Teachers can write and save open questions under a unique ID, in the webbapplication.
+Question marked as active by the teacher will be shown to students in the Instantify Android app.
+One word answers can be sent by the students and the result will be shown as a generated word clound on shared screen (webbsite).
+
+Second release (1.1)
+Teacher can write and save question with multiple prepared answers.
+Active question will be shown for students and multiple answers will be shown as radio buttons in the app.
+One answer can be sent by the student and the result will be shown as bar graphs on the shared screen.
+
+Third release (1.2)
+Closed sessions of question and answers will be saved by the system under a history category and the results from those sessions can be presented to the teachers on the webbapplication. A side by side presentation should be supported by the system for easier comparison of results.
+
+
 
