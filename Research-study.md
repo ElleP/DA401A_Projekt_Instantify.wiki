@@ -16,3 +16,18 @@ The voting starts by creating an event. You can start from scratch and create yo
 ### GoSoapBox
 The web-based application GoSoapBox allows teachers to gauge student understanding or confusion levels throughout a lesson, poll students and track the data for future reference. It can be used on laptops, tablets and smart phones. Voting for questions allows teachers to see the most pressing issues, the confusion barometer displays confusion among the entire class, and polls can be used to quickly assess comprehension on a class-wide level.
 Outside of class, GoSoapBox allows teachers to export a spreadsheet containing all of the data from the interaction during class. Each section of the spreadsheet is organized by individual student, so teachers can narrow in on assessing comprehension on an individual level. GoSoapBox accomplishes polls and quizzes just as other similar apps, it also promotes students engaging the teacher with questions.
+
+
+# Summary of interviews with teachers
+
+During planning of project Instantify a interview study was conducted on our intended users, teachers.
+All of our interviewees found the project to be useful as a tool in the classrooms and lectures. The feedback was very positive and all the interviewees gave us multiple scenarios and goals for the Instantify system to function and fulfill. 
+
+Scenarios teachers wanted to use Instantify in:
+* Create discussions in the classroom
+* Check if every student if following the lecture topic or course (quiz like questions)
+* Get feedback on expectations for a lecture or course.
+
+The interviews also revealed that the teachers has a higher demand on functionality than what was first intended for the project. As a respons to these demands we took these demands into consideration och planned them into future releases of the Instantify system.
+
+
