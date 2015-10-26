@@ -8,7 +8,7 @@ Firebase is a powerful platform for app's backend, including data storage, user 
 
 Instanify
 ` {`   
-  `"ID_001": {`   
+ \t`"ID_001": {`   
     `"active_question": "Android or Apple?",`   
   `"answers": {`   
     `"mob_id_001": "word_1",`   
