@@ -18,3 +18,7 @@ One individual at Malmö University (a lecturer) wants to get instant feedback f
 
 ## System overview
 ![](https://lh6.googleusercontent.com/_H00qUFDhOfm76NPQ9aSqRgbfgsJ1eqww8zMELz_H_ltPezSMNrtA7ouZbBqwOPHXPqfkw=w1256-h532)
+
+
+## Android Concept
+![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xft1/v/t35.0-12/s2048x2048/12116074_760457920747516_814068961_o.jpg?oh=56eb13b556a691e1961f5830b25d9a35&oe=56305A79)
