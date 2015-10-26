@@ -17,4 +17,4 @@ One individual at Malmö University (a lecturer) wants to get instant feedback f
 
 
 ## System overview
-![](https://drive.google.com/thumbnail?id=0B7uI40OMtMTZbGVaX0pCdDF3M2c&authuser=0&v=1444917093915&sz=w1256-h532)
+![](https://lh6.googleusercontent.com/_H00qUFDhOfm76NPQ9aSqRgbfgsJ1eqww8zMELz_H_ltPezSMNrtA7ouZbBqwOPHXPqfkw=w1256-h532)
