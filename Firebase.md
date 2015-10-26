@@ -5,10 +5,8 @@ Firebase is a powerful platform for app's backend, including data storage, user 
 
 ##Data structure & example data.
 ` {`   
-`"ID_001": {`
-
-        `"active_question": "Is it a good weather?",`
-
+`"ID_001": {`   
+`"active_question": "Is it a good weather?",`   
         `"answers": {`
             `"mob_id_001": "word_1",`
             `"mob_id_002": "word_2",`
