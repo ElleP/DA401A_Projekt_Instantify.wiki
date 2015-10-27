@@ -2,7 +2,12 @@ The Instantify system uses Firebase for data save and communication between appl
 
 Firebase is a powerful platform for app's backend, including data storage, user authentication, static hosting, and more!
 
-//Add more details
+When a teacher creates an ID, that will be a personal or collaborate instance for creating questions, a child with the created ID as value will be initiated on the top level on Firebase. At the same time three more sub children will be added under ID and that is:   
+*active_answers (the child the android app will listen for)   
+*answers (the child that all the student answers from app will be collected)   
+*question_que (child that will hold all question created by teacher, that the teacher wants to save)   
+*history (child that will hold finished sessions of active questions and answers for future developement)   
+
 
 ##Data structure & example data.
 
