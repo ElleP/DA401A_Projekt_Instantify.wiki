@@ -4,7 +4,7 @@ Firebase is a powerful platform for app's backend, including data storage, user 
 
 When a teacher creates a new ID, that will be a personal or collaborate instance for creating questions, a child with the created ID as value will be initiated on the top level of Firebase. At the same time three more sub children will be added under ID and that is:   
    
-* active_answers (the child the android app will listen for)   
+* active_answers (the child that the android app will listen for)   
 * answers (the child that all the student answers from app will be collected)   
 * question_que (child that will hold all question created by teacher, that the teacher wants to save)   
 * history (child that will hold finished sessions of active questions and answers for future developement)   
