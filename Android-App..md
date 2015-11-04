@@ -17,4 +17,7 @@ Logout button pressed.
 
 TextValidator implements TextWatcher and gets restricted words from wordExceptions array.
 
+**Screen view samples**
 
+![](https://github.com/Notika/Images/blob/master/android1.jpg)
+![](https://github.com/Notika/Images/blob/master/android2.jpg)
