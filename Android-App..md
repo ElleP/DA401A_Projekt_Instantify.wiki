@@ -1,4 +1,4 @@
-Structure of Android app
+**Structure of Android app**
 
 MainActivity used for creating main activity, which holds an implementation of  LoginFragment and 
 QuestionFragment callback interfaces. After initialisation it сreates and adds 
