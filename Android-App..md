@@ -16,3 +16,7 @@ ConfirmationFragment creates a view with LectureId text and Logout button. Activ
 Logout button pressed.
 
 TextValidator implements TextWatcher and gets restricted words from wordExceptions array.
+
+**Screen samples**
+
+![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xtf1/v/t34.0-12/12200963_769330583193583_734297058_n.jpg?oh=3ad554271a8b8f804ce523658de655e3&oe=563C8F68)
